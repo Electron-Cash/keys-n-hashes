@@ -1,0 +1,1 @@
+f1f67fd5d14599300903b889713b7d7ca730bb4ee6dfc267a5455cc4c0586c65  Electron-Cash-4.4.7-x86_64.AppImage

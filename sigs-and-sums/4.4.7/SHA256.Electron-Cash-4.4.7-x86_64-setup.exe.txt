@@ -1,0 +1,1 @@
+5a329fcc891f1bec6dfe48905132698922d735eeec1a89bd0bc3bfb65ff1ad10  Electron-Cash-4.4.7-x86_64-setup.exe
